@@ -22,7 +22,7 @@ client = AzureOpenAI(
 )
 
 # Streamlit UI
-st.title("🌸Poetica - Generate your own poems")
+st.title("🌸Poetica - personal poet")
 st.write("Enter a theme, and I’ll generate a short poem for you!")
 
 theme = st.text_input("Enter a theme (e.g., friendship, nature, space)")
