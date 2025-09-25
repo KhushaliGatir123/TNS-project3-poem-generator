@@ -1,6 +1,13 @@
 import streamlit as st
 from openai import AzureOpenAI
 
+# Set page configuration
+st.set_page_config(
+    page_title="Poem Generator",  # title in browser tab
+    page_icon="🌸",
+    layout="centered"
+)
+
 # Load Azure OpenAI credentials from Streamlit Secrets
 AZURE_OPENAI_API_KEY = st.secrets["AZURE_OPENAI_API_KEY"]
 AZURE_ENDPOINT = st.secrets["AZURE_ENDPOINT"]
@@ -15,7 +22,7 @@ client = AzureOpenAI(
 )
 
 # Streamlit UI
-st.title("🌸 AI Poem Generator")
+st.title("🌸 Poem Generator")
 st.write("Enter a theme, and I’ll generate a short poem for you!")
 
 theme = st.text_input("Enter a theme (e.g., friendship, nature, space)")
