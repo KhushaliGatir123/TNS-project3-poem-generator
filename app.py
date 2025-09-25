@@ -3,7 +3,7 @@ from openai import AzureOpenAI
 
 # Set page configuration
 st.set_page_config(
-    page_title="Poem Generator",  # title in browser tab
+    page_title="Poetica",  # title in browser tab
     page_icon="🌸",
     layout="centered"
 )
@@ -22,7 +22,7 @@ client = AzureOpenAI(
 )
 
 # Streamlit UI
-st.title("🌸 Poem Generator")
+st.title("🌸Poetica - Generate your own poems")
 st.write("Enter a theme, and I’ll generate a short poem for you!")
 
 theme = st.text_input("Enter a theme (e.g., friendship, nature, space)")
